@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swajal Makeover Beauty Salon & Academy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!--new NAV -->
+<nav>
+  <a class="nav-logo" href="#">Swajal <span>✦</span> Makeover</a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#appointment">Contact</a></li>
+  </ul>
+  <button class="nav-cta" onclick="openModal('nav')">Book Now</button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-left">
+    <p class="hero-tag">Ranchi's Premier Beauty Destination</p>
+    <h1 class="hero-h1">Where Every Look Becomes <em>Art</em></h1>
+    <p class="hero-sub">Expert bridal makeup, premium salon services & professional beauty training — all under one roof. Exclusively for women.</p>
+    <div class="hero-actions">
+      <button class="btn-primary" onclick="openModal('hero')">Book Appointment</button>
+      <a href="#gallery" class="btn-ghost">View Our Work</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-num">4.9★</div>
+        <div class="stat-label">Google Rating</div>
+      </div>
+      <div>
+        <div class="stat-num">500+</div>
+        <div class="stat-label">Brides Styled</div>
+      </div>
+      <div>
+        <div class="stat-num">20+</div>
+        <div class="stat-label">Services</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-collage">
+      <img class="img-main" src="images/Screenshot 2026-04-29 195153.png" alt="Bridal Makeup" />
+      <img src="images/Screenshot 2026-04-29 195204.png" alt="Salon" />
+      <img src="images/Screenshot 2026-04-29 195209.png" alt="Beauty" />
+    </div>
+    <div class="ornament">
+      <strong>✦</strong>
+      <span>Est. 2018</span>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-bar">
+  <div class="marquee-track">
+    <span>Bridal Makeup</span>
+    <span>Hair Styling</span>
+    <span>Facials</span>
+    <span>Body Waxing</span>
+    <span>Spa Services</span>
+    <span>Nail Art</span>
+    <span>Eyebrow Threading</span>
+    <span>Mehndi</span>
+    <span>Party Makeup</span>
+    <span>Skin Care</span>
+    <span>Bridal Makeup</span>
+    <span>Hair Styling</span>
+    <span>Facials</span>
+    <span>Body Waxing</span>
+    <span>Spa Services</span>
+    <span>Nail Art</span>
+    <span>Eyebrow Threading</span>
+    <span>Mehndi</span>
+    <span>Party Makeup</span>
+    <span>Skin Care</span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-header fade-up">
+    <h2 class="section-title">Our <em>Services</em></h2>
+    <p class="section-desc">A complete menu of beauty treatments designed to make you look and feel extraordinary.</p>
+  </div>
+
+  <div class="services-grid">
+    <div class="service-card fade-up">
+      <div class="service-icon">👁️</div>
+      <div class="service-name">Eyebrow Artistry</div>
+      <div class="service-desc">Threading, shaping & beautification for perfectly framed eyes.</div>
+    </div>
+    <div class="service-card fade-up">
+      <div class="service-icon">💍</div>
+      <div class="service-name">Bridal Services</div>
+      <div class="service-desc">Complete bridal packages — makeup, hair & prep for your wedding day.</div>
+    </div>
+    <div class="service-card fade-up">
+      <div class="service-icon">✨</div>
+      <div class="service-name">Facials & Skin</div>
+      <div class="service-desc">Brightening, anti-aging & glow facials tailored to your skin type.</div>
+    </div>
+    <div class="service-card fade-up">
+      <div class="service-icon">💅</div>
+      <div class="service-name">Manicure & Pedicure</div>
+      <div class="service-desc">Luxury hand and foot care with premium nail treatments.</div>
+    </div>
+    <div class="service-card fade-up">
+      <div class="service-icon">💇</div>
+      <div class="service-name">Hair Styling</div>
+      <div class="service-desc">Cuts, blowouts, braiding & styling for every occasion.</div>
+    </div>
+    <div class="service-card fade-up">
+      <div class="service-icon">🧖</div>
+      <div class="service-name">Waxing & Threading</div>
+      <div class="service-desc">Full body, Brazilian & facial waxing with professional precision.</div>
+    </div>
+    <div class="service-card fade-up">
+      <div class="service-icon">🛁</div>
+      <div class="service-name">Spa & Massage</div>
+      <div class="service-desc">Relaxing body massages and spa treatments for total rejuvenation.</div>
+    </div>
+    <div class="service-card fade-up">
+      <div class="service-icon">🎓</div>
+      <div class="service-name">Beauty Academy</div>
+      <div class="service-desc">Professional courses in makeup artistry and salon management.</div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="section-header fade-up">
+    <h2 class="section-title">Our <em>Work</em></h2>
+    <p class="section-desc" style="color:rgba(255,255,255,0.4)">Every client, a canvas. Every look, a masterpiece.</p>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item fade-up">
+      <img src="images/Screenshot 2026-04-29 195214.png" alt="Bridal Makeup" />
+      <div class="overlay"><div class="overlay-text">Bridal Glamour</div></div>
+    </div>
+    <div class="gallery-item fade-up">
+      <img src="images/Screenshot 2026-04-29 195224.png" alt="Party Look" />
+      <div class="overlay"><div class="overlay-text">Party Glam</div></div>
+    </div>
+    <div class="gallery-item fade-up">
+      <img src="images/Screenshot 2026-04-29 195231.png" alt="Skincare" />
+      <div class="overlay"><div class="overlay-text">Skin Glow</div></div>
+    </div>
+    <div class="gallery-item fade-up">
+      <img src="images/Screenshot 2026-04-29 195244.png" alt="Hair Style" />
+      <div class="overlay"><div class="overlay-text">Hair Artistry</div></div>
+    </div>
+    <div class="gallery-item fade-up">
+      <img src="images/Screenshot 2026-04-29 195153.png" alt="Manicure" />
+      <div class="overlay"><div class="overlay-text">Nail Design</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-img-wrap fade-up">
+    <img src="images/Screenshot 2026-04-29 195204.png" alt="Salon Interior" />
+    <div class="about-badge">
+      <strong>4.9</strong>
+      <span>Rated</span>
+    </div>
+  </div>
+  <div class="about-content fade-up">
+    <div class="section-header">
+      <h2 class="section-title">The Art of <em>Beauty</em></h2>
+    </div>
+    <p class="about-p">At Swajal Makeover Beauty Salon & Academy in Ranchi, we believe every woman deserves to feel extraordinary. Led by MUA Swajal Singh, our team of expert artists blends traditional techniques with modern trends.</p>
+    <p class="about-p">We're exclusively for women — a private, welcoming space where you can relax and transform. From everyday looks to grand bridal preparations, we're with you every step.</p>
+    <ul class="perks">
+      <li>Exclusively women-only salon for privacy & comfort</li>
+      <li>MUA Swajal Singh — multi-style bridal specialist</li>
+      <li>Premium products — hypoallergenic & skin-safe</li>
+      <li>Beauty academy with professional certification</li>
+      <li>Located near New Airport Road, Ranchi</li>
+    </ul>
+    <button class="btn-primary" onclick="openModal('about')">Book a Session</button>
+  </div>
+</section>
+
+<!-- APPOINTMENT -->
+<section id="appointment">
+  <div class="appt-left fade-up">
+    <h2 class="section-title">Book Your <em>Appointment</em></h2>
+    <p>Reserve your spot at Swajal Makeover. We'll confirm within 2 hours during salon hours.</p>
+    <div class="contact-info">
+      <div class="contact-row">
+        <span class="icon">📞</span>
+        <span>7978473129</span>
+      </div>
+      <div class="contact-row">
+        <span class="icon">📍</span>
+        <span>Near New Airport Road, near Faith Traders, Tumbaguttu, Ranchi, Jharkhand 834010</span>
+      </div>
+      <div class="contact-row">
+        <span class="icon">🕐</span>
+        <span>Open Monday–Saturday · 11:00 AM – 8:00 PM</span>
+      </div>
+    </div>
+  </div>
+  <div class="appt-form fade-up">
+    <div class="form-title">Reserve Your Visit</div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Your Name</label>
+        <input type="text" id="f-name" placeholder="Full name" />
+      </div>
+      <div class="form-group">
+        <label>Phone Number</label>
+        <input type="tel" id="f-phone" placeholder="+91 XXXXX XXXXX" />
+      </div>
+    </div>
+    <div class="form-group">
+      <label>Service</label>
+      <select id="f-service">
+        <option value="">— Select a Service —</option>
+        <option>Bridal Makeup Package</option>
+        <option>Party Makeup</option>
+        <option>Eyebrow Threading / Shaping</option>
+        <option>Facial Treatment</option>
+        <option>Hair Styling</option>
+        <option>Body Waxing</option>
+        <option>Manicure & Pedicure</option>
+        <option>Spa & Massage</option>
+        <option>Brazilian Waxing</option>
+        <option>Shampoo & Conditioning</option>
+        <option>Beauty Academy Course</option>
+        <option>Other / Consultation</option>
+      </select>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>Preferred Date</label>
+        <input type="date" id="f-date" />
+      </div>
+      <div class="form-group">
+        <label>Preferred Time</label>
+        <select id="f-time">
+          <option value="">Select time</option>
+          <option>11:00 AM</option>
+          <option>12:00 PM</option>
+          <option>1:00 PM</option>
+          <option>2:00 PM</option>
+          <option>3:00 PM</option>
+          <option>4:00 PM</option>
+          <option>5:00 PM</option>
+          <option>6:00 PM</option>
+          <option>7:00 PM</option>
+        </select>
+      </div>
+    </div>
+    <button class="btn-book" onclick="submitForm()">✦ Confirm Appointment</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Swajal <span>✦</span> Makeover</div>
+  <div class="footer-copy">© 2025 Swajal Makeover Beauty Salon & Academy, Ranchi</div>
+  <div class="footer-links">
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#appointment">Book</a>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-backdrop" id="modal">
+  <div class="modal">
+    <div class="modal-icon">✦</div>
+    <h2>You're Booked!</h2>
+    <p>Thank you for choosing Swajal Makeover. Your appointment request has been received.</p>
+    <div class="modal-details" id="modal-details">
+      <strong>Name:</strong> Guest<br>
+      <strong>Service:</strong> —<br>
+      <strong>Date & Time:</strong> —<br>
+      <strong>Contact:</strong> —
+    </div>
+    <div class="modal-ref" id="modal-ref">Ref: SWJ-000000</div>
+    <p style="font-size:0.78rem;color:#7a6040;margin-bottom:1.5rem;">We'll call you on <strong id="modal-phone">your number</strong> to confirm within 2 hours during salon hours.</p>
+    <button class="btn-close-modal" onclick="closeModal()">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
